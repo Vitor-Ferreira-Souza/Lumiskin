@@ -660,6 +660,14 @@ main { overflow-x: hidden; }
   white-space: nowrap;
 }
 
+.contact-channel-copy a {
+  color: inherit;
+}
+.contact-channel-copy a:hover {
+  text-decoration: underline;
+  color: var(--green);
+}
+
 .contact-form {
   display: grid;
   gap: 18px;

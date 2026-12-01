@@ -34,10 +34,12 @@ Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Admi
 
 ## Observações
 
-- Lumiskin é uma marca fictícia criada para fins de demonstração e estudos. 
-- Os produtos, preços, contatos e informações exibidos são ilustrativos.
+- Lumiskin é uma marca fictícia criada para fins acadêmicos.
+- A conta do Instagram é real e foi criada para este trabalho escolar.
+- O produto é real e foi produzido para este trabalho; o preço foi calculado para o projeto.
+- O contato telefônico exibido é ilustrativo.
 - O formulário não está conectado a um serviço de envio por e-mail ou API.
-- Para uso comercial, será necessário substituir os contatos e dados por informações reais.
+- Para uso comercial, será necessário substituir o contato telefônico ilustrativo por um contato real.
 
 ## Autor
 
