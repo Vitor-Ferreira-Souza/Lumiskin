@@ -1,4 +1,4 @@
-# Lumiskin
+# LumiSkin
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -7,7 +7,7 @@
 
 ## Sobre o projeto
 
-Lumiskin é um site institucional e comercial responsivo para uma empresa fictícia de produtos naturais para cuidados com a pele.
+LumiSkin é um site institucional e comercial responsivo para uma empresa fictícia de produtos naturais para cuidados com a pele.
 
 O projeto apresenta os produtos, ingredientes, informações sobre a marca, opções de compra e canais de contato em uma experiência visual pensada para desktop, tablet e dispositivos móveis.
 
@@ -34,7 +34,7 @@ Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Admi
 
 ## Observações
 
-- Lumiskin é uma marca fictícia criada para fins acadêmicos.
+- LumiSkin é uma marca fictícia criada para fins acadêmicos.
 - A conta do Instagram é real e foi criada para este trabalho escolar.
 - O produto é real e foi produzido para este trabalho; o preço foi calculado para o projeto.
 - O contato telefônico exibido é ilustrativo.
