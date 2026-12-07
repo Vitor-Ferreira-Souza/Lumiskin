@@ -45,6 +45,11 @@ Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Admi
 
 Projeto desenvolvido por **Vitor Ferreira de Souza**, com auxílio de **GitHub Copilot**.
 
+## Acesso ao projeto
+
+link: https://vitor-ferreira-souza.github.io/Lumiskin/
+
+
 ## Licença
 
 Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
