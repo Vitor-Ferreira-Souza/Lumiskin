@@ -11,8 +11,7 @@ LumiSkin é um site institucional e comercial responsivo para uma empresa fictí
 
 O projeto apresenta os produtos, ingredientes, informações sobre a marca, opções de compra e canais de contato em uma experiência responsiva para computadores, tablet e dispositivos móveis.
 
-Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Administração integrado ao Ensino Médio do Senac São Miguel Paulista. A proposta era criar uma empresa fictícia, desenvolver um produto e apresentar o projeto por meio de um site. O desenvolvimento foi feito com HTML, CSS e JavaScript, com auxílio da inteligência artificial GitHub Copilot.
-
+Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Administração integrado ao Ensino Médio do Senac São Miguel Paulista. A proposta era criar uma empresa fictícia, desenvolver um produto e apresentar o projeto por meio de um site. 
 ## Funcionalidades
 
 - Design responsivo para diferentes tamanhos de tela
@@ -39,7 +38,6 @@ Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Admi
 - O produto é real e foi produzido para este trabalho; o preço foi calculado para o projeto.
 - O contato telefônico exibido é ilustrativo.
 - O formulário não está conectado a um serviço de envio por e-mail ou API.
-- Para uso comercial, será necessário substituir o contato telefônico ilustrativo por um contato real.
 
 ## Autor
 
