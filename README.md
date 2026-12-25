@@ -9,7 +9,7 @@
 
 LumiSkin é um site institucional e comercial responsivo para uma empresa fictícia de produtos naturais para cuidados com a pele.
 
-O projeto apresenta os produtos, ingredientes, informações sobre a marca, opções de compra e canais de contato em uma experiência visual pensada para desktop, tablet e dispositivos móveis.
+O projeto apresenta os produtos, ingredientes, informações sobre a marca, opções de compra e canais de contato em uma experiência responsiva para computadores, tablet e dispositivos móveis.
 
 Este projeto foi desenvolvido como trabalho acadêmico do curso Técnico em Administração integrado ao Ensino Médio do Senac São Miguel Paulista. A proposta era criar uma empresa fictícia, desenvolver um produto e apresentar o projeto por meio de um site. O desenvolvimento foi feito com HTML, CSS e JavaScript, com auxílio da inteligência artificial GitHub Copilot.
 
